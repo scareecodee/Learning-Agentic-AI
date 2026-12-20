@@ -8,3 +8,7 @@ tavily-python
 python-dotenv
 langchainhub
 streamlit
+pypdf
+langchain-huggingface 
+sentence-transformers
+chromadb
